@@ -1,3 +1,4 @@
+<img width="2576" height="764" alt="wordmark" src="https://github.com/user-attachments/assets/5783c91f-4bfb-4be7-8e28-b7524a9fa314" />
 # Flow by TheTwelfth
 
 Abone olduğun kanalların izlemediğin videolarını tek ekranda toplayan, tek tıkla "Sonra İzle"ye kaydeden
